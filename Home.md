@@ -25,7 +25,7 @@ This project tells two parallel stories:
 
 ### The Origin Story
 
-Born from my own experience as tech professional with the desire to relocate to the DMV area. I've tried evaluating relocation options, but the very thought of it can be overwhelming. This app evolved from a personal need into a product for others navigating similar transitions and/or layoffs the are currently affecting the tech sector, primarily Cloud Professionals. This wiki documents that evolution and the product thinking behind it.
+Born from my own experience as tech professional with the desire to relocate to the DMV area. I've tried evaluating relocation options, but the very thought of it can be overwhelming. This app evolved from a personal need into a product for others navigating similar transitions and/or layoffs currently affecting the tech sector, primarily Cloud Professionals. This wiki documents that evolution and the product thinking behind it.
 
 ---
 
