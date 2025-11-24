@@ -1,4 +1,4 @@
-Sprint Number: 1 Complete
+## Sprint Number: 1 Complete
 Duration: 2 weeks
 Start Date: 11/18/2025
 End Date: 12/2/2025
@@ -17,8 +17,10 @@ Sprint Capacity: 2 weeks solo development = ~40-50 hours available
 Estimated Sprint Load: 3 Large + 1 Medium = ~35-40 hours (reasonable)
 
 
+***
 
-Sprint Number: 2
+
+## Sprint Number: 2
 Duration: 2 weeks
 Start Date: 12/3/2025
 End Date: 12/17/2025
